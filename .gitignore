@@ -1,0 +1,8 @@
+/go-health
+*.exe
+*.test
+/coverage.out
+.env
+.env.*
+!.env.example
+.DS_Store
